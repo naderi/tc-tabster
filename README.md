@@ -49,6 +49,7 @@ The keys can be changed in a `[Keys]` section of `Tabster.ini`, one line per act
 | `Theme` | `0` like Windows (default), `1` light, `2` dark, `3` like Total Commander | Color design |
 | `TabPosition` | `Top` (default), `Bottom`, `Left`, `Right` | Where the tab bar sits |
 | `TabHeight` | `20`–`64` (default `32`) | Height of a tab in pixels at 96 dpi |
+| `TabFontSize` | `7`–`20` (default `9`) | Font size of the tab titles in points |
 | `MinTabWidth` / `MaxTabWidth` | `60`–`600` (default `110` / `240`) | Tab width of a top or bottom bar |
 | `SideTabWidth` | `100`–`500` (default `200`) | Width of a left or right bar |
 | `AlwaysShowTabs` | `1` / `0` (default `0`) | Show the tab bar also for a single tab |

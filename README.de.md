@@ -49,6 +49,7 @@ Die `Tabster.ini` (Abschnitt `[Tabster]`) wird beim ersten Start neben dem Plugi
 | `Theme` | `0` wie Windows (Standard), `1` hell, `2` dunkel, `3` wie Total Commander | Farbdesign |
 | `TabPosition` | `Top` (Standard), `Bottom`, `Left`, `Right` | Wo die Tabbar sitzt |
 | `TabHeight` | `20`–`64` (Standard `32`) | Höhe eines Tabs in Pixeln bei 96 dpi |
+| `TabFontSize` | `7`–`20` (Standard `9`) | Schriftgröße der Tab-Titel in Punkt |
 | `MinTabWidth` / `MaxTabWidth` | `60`–`600` (Standard `110` / `240`) | Tab-Breite einer oberen oder unteren Leiste |
 | `SideTabWidth` | `100`–`500` (Standard `200`) | Breite einer linken oder rechten Leiste |
 | `AlwaysShowTabs` | `1` / `0` (Standard `0`) | Tabbar auch bei einem einzelnen Tab zeigen |
