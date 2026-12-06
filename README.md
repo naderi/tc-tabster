@@ -29,16 +29,17 @@ Requires Windows 10 or 11.
 
 | Key | Action |
 |---|---|
-| Ctrl+Tab, Ctrl+PgDn | Next tab |
+| Ctrl+Tab | Switch between the last two active tabs |
+| Ctrl+PgDn | Next tab |
 | Ctrl+Shift+Tab, Ctrl+PgUp | Previous tab |
 | Alt+1 … Alt+9 | Jump to tab 1 … 9 |
 | Ctrl+W | Close tab |
 | Ctrl+Shift+W | Close all tabs |
 | Shift+Esc | Open the tab in its own window |
 | F11 | Maximize |
-| Esc | Close the current tab (Lister's own behaviour) |
+| Esc | Close the current tab |
 
-The keys can be changed in a `[Keys]` section of `Tabster.ini`, one line per action: `CloseTab=Ctrl+W`. Several alternatives are separated by commas (`NextTab=Ctrl+Tab, Ctrl+PgDn`); `None` turns an action off. The actions are `NextTab`, `PrevTab`, `CloseTab`, `CloseAll`, `DetachTab`, `Maximize` and `Tab1` … `Tab9`.
+The keys can be changed in a `[Keys]` section of `Tabster.ini`, one line per action: `CloseTab=Ctrl+W`. Several alternatives are separated by commas (`NextTab=Ctrl+PgDn`); `None` turns an action off. The actions are `NextTab`, `PrevTab`, `LastTab`, `CloseTab`, `CloseAll`, `DetachTab`, `Maximize` and `Tab1` … `Tab9`.
 
 ## Settings
 

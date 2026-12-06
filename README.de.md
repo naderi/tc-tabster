@@ -36,9 +36,9 @@ Voraussetzung: Windows 10 oder 11.
 | Strg+Umschalt+W | Alle Tabs schließen |
 | Umschalt+Esc | Tab in eigenem Fenster öffnen |
 | F11 | Maximieren |
-| Esc | Aktuellen Tab schließen (Verhalten des Listers) |
+| Esc | Aktuellen Tab schließen |
 
-Die Tasten lassen sich in einem Abschnitt `[Keys]` der `Tabster.ini` ändern, eine Zeile pro Aktion: `CloseTab=Ctrl+W`. Mehrere Alternativen werden durch Kommas getrennt (`NextTab=Ctrl+Tab, Ctrl+PgDn`); `None` schaltet eine Aktion ab. Die Aktionen heißen `NextTab`, `PrevTab`, `CloseTab`, `CloseAll`, `DetachTab`, `Maximize` und `Tab1` … `Tab9`; die Tasten werden englisch geschrieben (`Ctrl`, `Shift`, `Alt`, `PgUp`, `PgDn`, …).
+Die Tasten lassen sich in einem Abschnitt `[Keys]` der `Tabster.ini` ändern, eine Zeile pro Aktion: `CloseTab=Ctrl+W`. Mehrere Alternativen werden durch Kommas getrennt (`NextTab=Ctrl+PgDn`); `None` schaltet eine Aktion ab. Die Aktionen heißen `NextTab`, `PrevTab`, `LastTab`, `CloseTab`, `CloseAll`, `DetachTab`, `Maximize` und `Tab1` … `Tab9`; die Tasten werden englisch geschrieben (`Ctrl`, `Shift`, `Alt`, `PgUp`, `PgDn`, …).
 
 ## Einstellungen
 
