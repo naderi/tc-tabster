@@ -29,7 +29,8 @@ Voraussetzung: Windows 10 oder 11.
 
 | Taste | Aktion |
 |---|---|
-| Strg+Tab, Strg+Bild↓ | Nächster Tab |
+| Strg+Tab | Antippen: zwischen den letzten zwei aktiven Tabs wechseln. Strg gedrückt halten und Tab wiederholt drücken: durch alle Tabs, zuletzt benutzte zuerst (mit Umschalt rückwärts) |
+| Strg+Bild↓ | Nächster Tab |
 | Strg+Umschalt+Tab, Strg+Bild↑ | Vorheriger Tab |
 | Alt+1 … Alt+9 | Zu Tab 1 … 9 springen |
 | Strg+W | Tab schließen |

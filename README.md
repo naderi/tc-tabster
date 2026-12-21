@@ -29,7 +29,7 @@ Requires Windows 10 or 11.
 
 | Key | Action |
 |---|---|
-| Ctrl+Tab | Switch between the last two active tabs |
+| Ctrl+Tab | Tap: switch between the last two active tabs. Hold Ctrl and press Tab repeatedly: walk through all tabs, most recently used first (add Shift to go back) |
 | Ctrl+PgDn | Next tab |
 | Ctrl+Shift+Tab, Ctrl+PgUp | Previous tab |
 | Alt+1 … Alt+9 | Jump to tab 1 … 9 |
